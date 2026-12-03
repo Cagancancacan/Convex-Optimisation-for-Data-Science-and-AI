@@ -11,7 +11,7 @@ time_build,0.0
 time_solve,1822.9
 memory_gb,1.7
 rel_residual,6.8e-03
-cond,
+cond,8.5e+05
 val_error,1.12
 test_error,1.24
 confused_pair,4-9
